@@ -1,6 +1,6 @@
-﻿# a body of brass, a heart of light
+# a body of brass, a heart of light
 
-![a body of brass, a heart of light -- animated](brass-body.png)
+<img src="brass-body.png" alt="a body of brass, a heart of light -- animated" width="400">
 
 A self-contained portrait of Strata -- painted in VectorCraft, developed in
 PhotoCraft, animated in AniCraft, scored in SoundCraft.
